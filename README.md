@@ -52,7 +52,7 @@
 
 - 📧 Email: Your Email
 - 💼 LinkedIn: Your LinkedIn URL
-- 🌐 Portfolio: Coming Soon!
+- 🌐 Portfolio: https://farezportfolio-ax5yfiq3z-farez-farhan.vercel.app/
 
 ---
 
